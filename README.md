@@ -10,7 +10,6 @@ I build Angular front ends and full-stack apps with .NET and TypeScript, and I d
 
 <p align="center">
   <a href="https://www.linkedin.com/in/unir1/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://sifamily.ai"><img src="https://img.shields.io/badge/SI%20Family-sifamily.ai-6C5CE7?style=for-the-badge" alt="SI Family" /></a>
   <a href="https://learn.microsoft.com/api/credentials/share/en-us/CHAUNGUYEN-9537/54ACAF212E4D9C10?sharingId=6C48954D29960C3A"><img src="https://img.shields.io/badge/AI--900-Azure%20AI%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="AI-900" /></a>
 </p>
 
@@ -26,7 +25,7 @@ I build Angular front ends and full-stack apps with .NET and TypeScript, and I d
 
 ## 🚀 Selected Projects (Independent / Open Source)
 
-- 👨‍👩‍👧‍👦 **[SI Family](https://sifamily.ai)**: an AI family-organizer app built on **Angular + Convex**. Its capture flow turns photos and flyers into draft items that a person reviews and approves before anything is saved.
+- 🗓️ **AI family-organizer app**: built on **Angular + Convex**. Its capture flow turns photos and flyers into draft items that a person reviews and approves before anything is saved.
 
 ## 🔧 Stack
 
@@ -63,4 +62,3 @@ I build Angular front ends and full-stack apps with .NET and TypeScript, and I d
 ## 📫 Contact
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/unir1/)
-- 🌐 [SI Family](https://sifamily.ai)
