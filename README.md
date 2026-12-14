@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Chau (Joe) Nguyen 👋</h1>
 
 <p align="center">
-<strong>Software Architect · AI Solutions Architect · Senior Angular / .NET / TypeScript Engineer</strong> · 25+ years · Cypress, TX · Open to remote
+<strong>Software Architect · AI Solutions Architect · Senior Angular / .NET / TypeScript Engineer</strong> · 25+ years · Houston, TX
 </p>
 
 <p align="center">
